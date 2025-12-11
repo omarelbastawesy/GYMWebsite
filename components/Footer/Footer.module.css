@@ -1,0 +1,146 @@
+.footer {
+  width: 100%;
+  background: linear-gradient(#06070600 0%, #060706 17%);
+}
+
+/* Container */
+.container {
+  padding: 150px 0;
+  max-width: 1280px;
+  display: flex;
+  border-bottom: 1px solid rgb(26, 26, 26);
+  justify-content: space-between;
+}
+
+/* Footer Card */
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10rem 0 3rem 0;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.footerCard {
+  width: 100%;
+  max-width: 300px;
+  height: 15rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.footerCard h3 {
+  color: red;
+  font-size: 1.6rem;
+}
+
+/* First Card */
+.firstCard {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 0 0 0;
+}
+
+.firstCard p {
+  color: var(--pragraph);
+}
+
+.firstCard a {
+  color: var(--pragraph);
+  padding: 10px 0 0 0;
+  text-decoration: none;
+  transition: 400ms ease-in-out;
+}
+
+.firstCard a:hover {
+  color: red;
+}
+
+.firstCard {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2re;
+}
+
+.social {
+  display: flex;
+  padding: 40px 0 0 0;
+}
+
+.social svg {
+  color: var(--pragraph);
+  margin-right: 10px;
+  cursor: pointer;
+  transition: all 300ms ease-in-out;
+}
+
+.social svg:hover {
+  color: red;
+}
+
+/* Useful Links */
+.usefulLinks {
+  padding: 40px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.usefulLinks a {
+  color: var(--pragraph);
+  padding: 10px 0 0 0;
+  text-decoration: none;
+  transition: 400ms ease-in-out;
+}
+
+.usefulLinks a:hover {
+  color: red;
+}
+
+/* Subscribe */
+.subscribe {
+  padding: 40px 0 0 0;
+}
+
+.input {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.input input {
+  height: 44px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.subscribe p {
+  color: var(--pragraph);
+}
+
+/* CopyRight */
+.copyright p {
+  padding: 20px 0;
+  color: var(--pragraph);
+  text-align: center;
+  border-top: solid 1px var(--main-color);
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .container {
+    padding: 100px 0;
+    flex-wrap: wrap;
+  }
+}

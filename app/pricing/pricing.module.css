@@ -1,0 +1,61 @@
+/* Pricing.module.css */
+
+.pricingPage {
+  min-height: 100vh;
+  padding-bottom: 100px;
+  background: var(--black);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.Bg {
+  height: 100vh;
+  width: 100%;
+  position: fixed;
+  left: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  background: radial-gradient(
+    at center center,
+    rgba(181, 8, 8, 0.38) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.Bg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* HERO */
+.pricingHeader {
+  position: relative;
+  top: 15vh;
+  text-align: center;
+  padding: 90px 10% 40px;
+  z-index: 2;
+}
+
+.pricingMainTitle {
+  font-size: 58px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  position: relative;
+}
+
+.pricingDesc {
+  font-size: 18px;
+  opacity: 0.8;
+  margin-top: 10px;
+}

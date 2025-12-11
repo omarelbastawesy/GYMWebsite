@@ -1,0 +1,43 @@
+[
+  {
+    "Id": 1,
+    "Name": "Basic",
+    "Cost": "19$",
+    "Type": "month",
+    "Advantages": [
+      "Full gym access",
+      "Locker room",
+      "5 days/week access",
+      "personal training sessions"
+    ],
+    "Disadvantages": ["Classes included", "Personal trainer"],
+    "to": "/contact"
+  },
+  {
+    "Id": 2,
+    "Name": "Pro",
+    "Cost": "39$",
+    "Type": "month",
+    "Advantages": [
+      "(24 / 7) unlimited access",
+      "All fitness classes",
+      "Sauna & showers"
+    ],
+    "Disadvantages": [],
+    "to": "/contact"
+  },
+  {
+    "Id": 3,
+    "Name": "Elite",
+    "Cost": "79$",
+    "Type": "month",
+    "Advantages": [
+      "Unlimited everything",
+      "Unlimited PT sessions",
+      " Meal & nutrition plans",
+      "Dedicated transformation coach"
+    ],
+    "Disadvantages": [],
+    "to": "/contact"
+  }
+]

@@ -1,0 +1,20 @@
+.heading {
+  width: 100%;
+  text-align: center;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.heading h2 {
+  font-size: 2.4rem;
+  color: var(--white);
+  z-index: 1;
+  position: relative;
+}
+
+.heading p {
+  color: var(--paragraph);
+  font-size: 1rem;
+  z-index: 1;
+  position: relative;
+}

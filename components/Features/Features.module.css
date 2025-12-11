@@ -1,0 +1,63 @@
+.features {
+  width: 100%;
+  background: var(--bg-dark);
+  padding: 15px 0;
+}
+
+.container {
+  padding: 150px 0;
+  max-width: 1200px;
+}
+
+/* Wrapper */
+.featureWrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  padding-top: 80px;
+}
+
+/* Card */
+.featureCard {
+  width: 100%;
+  max-width: 220px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.featureIcon {
+  width: 60px;
+  margin: 0 auto;
+  transition: 0.3s ease;
+}
+
+.featureCard:hover .featureIcon {
+  width: 70px;
+}
+
+/* Text */
+.title {
+  color: #fff;
+  padding: 20px 0 10px;
+  font-size: 1.5rem;
+}
+
+.info {
+  color: var(--pragraph);
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (min-width: 509px) and (max-width: 905px) {
+  .featureCard {
+    padding: 20px 0 0;
+  }
+}
+
+@media (max-width: 594px) {
+  .featureWrapper {
+    justify-content: center;
+    gap: 40px;
+  }
+}

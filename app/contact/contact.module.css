@@ -1,0 +1,188 @@
+
+/* General Page Styles */
+.contactPage {
+  padding: 0 20px;
+  color: #060706e3;
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Background */
+.Bg {
+  height: 100vh;
+  width: 100%;
+  position: fixed;
+  left: 0;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  background: radial-gradient(
+    at center center,
+    rgba(181, 8, 8, 0.38) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.Bg img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+  flex-direction: column;
+  padding-top: 20vh;
+  
+}
+
+/* Header */
+.contactHeader {
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.contactHeader h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: var(--white);
+}
+
+.contactHeader p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Cards Layout */
+.contactContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  position: relative;
+}
+
+.card {
+  background: #060706e3;
+  color: var(--white);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  flex: 1 1 350px;
+  max-width: 450px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* Contact Info */
+.contactInfo h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.contactInfo p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Form */
+.contactForm h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.inputGroup {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  padding: 15px 15px;
+  border-radius: 10px;
+  border: 1px solid var(--pragraph);
+  font-size: 1rem;
+  transition: 0.3s;
+  background: transparent;
+}
+
+.inputGroup label {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #aaa;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.inputGroup input:focus + label,
+.inputGroup input:not(:placeholder-shown) + label,
+.inputGroup textarea:focus + label,
+.inputGroup textarea:not(:placeholder-shown) + label {
+  top: -10px;
+  left: 10px;
+  color: var(--main-color);
+  font-size: 0.85rem;
+  background: #060706e3;
+  padding: 0 5px;
+}
+
+.inputGroup textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+/* Submit Button */
+.submitBtn {
+  width: 100%;
+  padding: 15px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: var(--main-color);
+  border: none;
+  border-radius: 10px;
+  color: #060706e3;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitBtn:hover {
+  background: #f06595;
+  transform: translateY(-2px);
+}
+
+/* Map Section */
+.mapSection {
+  position: relative;
+  margin-top: 60px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contactContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+}

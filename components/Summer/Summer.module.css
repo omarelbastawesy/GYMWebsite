@@ -1,0 +1,77 @@
+.summer {
+  width: 100%;
+  padding: 8rem 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  position: relative;
+}
+
+.Bg {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  background: radial-gradient(
+    at center center,
+    rgba(181, 8, 8, 0.38) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.bgImage {
+  object-fit: cover;
+  z-index: 0;
+}
+
+.container {
+  z-index: 1;
+  position: relative;
+  padding: 3rem 0;
+  max-width: 1200px;
+  z-index: 1;
+}
+
+.heading {
+  z-index: 1;
+  position: relative;
+  width: 400px;
+}
+
+.heading h2 {
+  font-size: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Button wrapper */
+.link {
+  display: block;
+  margin: 40px auto;
+  z-index: 1;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive */
+@media (max-width: 769px) {
+  .heading {
+    width: 300px;
+  }
+
+  .heading h2 {
+    font-size: 2rem;
+  }
+}

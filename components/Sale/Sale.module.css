@@ -1,0 +1,71 @@
+.saleSection {
+  width: 100%;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Background */
+.bg {
+  position: absolute;
+  overflow: hidden;
+  height: 50vh;
+  width: 100vw;
+  right: 0;
+}
+
+.bgImage {
+  object-fit: cover;
+}
+
+/* Container + Content */
+.container {
+  position: relative;
+  padding: 200px 0;
+  display: flex;
+  max-width: 1200px;
+  justify-content: flex-end;
+  z-index: 1;
+}
+
+/* Content Wrapper */
+.wrapper {
+  position: relative;
+}
+.wrapper h3 {
+  color: var(--white);
+  font-size: 2.6rem;
+}
+
+.wrapper h2 {
+  color: var(--main-color);
+  font-size: 6rem;
+}
+
+.wrapper p {
+  padding: 10px 0 40px 0;
+  max-width: 500px;
+  color: var(--white);
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .container {
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px;
+  }
+
+  .wrapper h3 {
+    font-size: 2rem;
+  }
+
+  .wrapper h2 {
+    font-size: 4rem;
+  }
+
+  .wrapper p {
+    font-size: 1rem;
+  }
+}

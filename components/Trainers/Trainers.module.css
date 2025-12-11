@@ -1,0 +1,136 @@
+.trainers {
+  width: 100%;
+  position: relative;
+}
+
+/* Background */
+.Bg {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  left: 0;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(
+    at center center,
+    rgba(181, 8, 8, 0.38) 0%,
+    rgba(0, 0, 0, 0.6) 100%
+  );
+}
+
+.bgImage {
+  object-fit: cover;
+}
+
+/* Heading */
+.heading {
+  position: relative;
+  z-index: 2;
+  padding-top: 5rem;
+  text-align: center;
+  color: var(--white);
+}
+
+/* Container */
+.container {
+  z-index: 2;
+  position: relative;
+  padding: 5rem 0;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-evenly;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.trainerCard {
+  min-width: 280px;
+  max-width: 380px;
+  text-align: center;
+  color: var(--white);
+  margin-bottom: 30px;
+}
+
+/* if whole card wrapped by Link, remove default link styles */
+.cardLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* scoped children */
+.trainerCard .trainerBgImage {
+  height: 400px;
+  display: flex;
+  align-items: flex-end;
+  border-radius: 0.4rem;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  transition: 300ms ease;
+  position: relative;
+}
+
+.trainerCard .trainerBgImage:hover .social {
+  background: rgba(0, 0, 0, 0.5);
+  height: 400px;
+}
+
+.trainerCard .social {
+  width: 100%;
+  height: 360px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 300ms ease;
+  gap: 0.8rem;
+}
+
+/* FontAwesomeIcon will render an <svg> but we add a local class "icon" */
+.icon {
+  border: 1px solid var(--pragraph);
+  color: var(--pragraph);
+  padding: 12px;
+  margin: 0 6px;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 300ms ease;
+}
+
+/* style the inner svg inside icon to align nicely */
+.icon svg {
+  height: 14px;
+  width: 14px;
+}
+
+.icon:hover {
+  background: red;
+  border-color: red;
+}
+
+/* name & type */
+.name {
+  font-size: 1.8rem;
+  margin-top: 10px;
+}
+
+.type {
+  color: var(--white);
+}
+
+/* responsive */
+@media (max-width: 769px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -1,26 +1,53 @@
-@import "tailwindcss";
-
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  --white: #ffffff;
+  --black: #000000;
+  --main-color: #ff1414;
+  --main-color-hover: #ff7272;
+  --pragraph: #eeeeee;
+  --bg-dark: #060706;
+  --gold-icon: gold;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-p: 1rem;
+  --font-h1: 4rem;
+  --font-h2: 2rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--white);
+}
+
+h1 {
+  font-size: var(--font-h1);
+}
+h2 {
+  font-size: var(--font-h2);
+}
+p,
+span {
+  font-size: var(--font-p);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: 0.3s !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+.background {
+  background: radial-gradient(
+      at center center,
+      rgba(181, 8, 8, 0.38) 0%,
+      rgba(0, 0, 0, 0.6) 100%
+    ),
+    url(https://images.unsplash.com/photo-1651340048650-9bb75627f3de?q=80&w=1427&auto=format)
+      no-repeat center/cover;
+  position: relative;
 }
